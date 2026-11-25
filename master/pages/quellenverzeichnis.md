@@ -17,7 +17,7 @@ study_role: "Quellenverzeichnis"
 categories: ["Bildung/Lernkurse", "Hochschule/Elektrotechnik"]
 keywords: ["Quellenverzeichnis", "Elektrotechnik"]
 website: "https://monowlith.com"
-github: "https://github.com/monowlith-com/learning-courses-university-electrical-engineering-de"
+github: "https://github.com/monowlith-com/learning-courses-university-electrical-engineering-and-information-technology-de"
 license: "CC BY-NC-SA 4.0 International"
 ---
 

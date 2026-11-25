@@ -11,7 +11,7 @@ Thematisch gegliederter Lernkurs in deutscher Sprache.
 ![modules](https://img.shields.io/badge/modules-31-blue?style=flat-square)
 ![lessons](https://img.shields.io/badge/lessons-171-blue?style=flat-square)
 ![license](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-green?style=flat-square)
-![Last commit](https://img.shields.io/github/last-commit/monowlith-com/learning-courses-university-electrical-engineering-de?style=flat-square)
+![Last commit](https://img.shields.io/github/last-commit/monowlith-com/learning-courses-university-electrical-engineering-and-information-technology-de?style=flat-square)
 
 **[Kurs öffnen](https://monowlith-com.github.io/learning-courses/?course=university_electrical-engineering&module=M1&lesson=L1&syslang=de&doclang=de&theme=light)**
 
