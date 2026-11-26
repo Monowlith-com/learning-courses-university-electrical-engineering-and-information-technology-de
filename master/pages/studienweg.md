@@ -2,9 +2,9 @@
 document_id: "university_electrical_engineering_de:studienweg"
 series_id: "university_electrical_engineering_de:M1-L1"
 series_part: 172
-document_version: "0.25.0"
+document_version: "0.25.1"
 created: "2026-11-19"
-updated: "2026-11-19"
+updated: "2026-11-25"
 title: "Studienweg"
 author: "Stephan Kühn"
 document_type: "Begleitmaterial"
@@ -363,7 +363,7 @@ Alle 31 Module und 171 deutschsprachigen Lektionen sind ausgearbeitet. Der eigen
 
 ## Belegbasis {#S4}
 
-- [KIT – B.Sc. Elektrotechnik und Informationstechnik, Modulhandbuch WiSe 2026/27](https://s.kit.edu/mhb-etit-bsc23), SPO 2023, §§ 12.4 und 13.41, Lineare Elektrische Netze [M-ETIT-106417].
+- [KIT – B.Sc. Elektrotechnik und Informationstechnik, Modulhandbuch SoSe 2026 (Stand 06.03.2026)](https://s.kit.edu/mhb-etit-bsc23) · SPO 2023, Abschnitte 11.4 und 12.41, Lineare Elektrische Netze (M-ETIT-106417); Curriculumbeleg · Zuletzt abgerufen: 2026-11-25
 - [TUM – B.Sc. Elektrotechnik und Informationstechnik, Modulhandbuch 23.07.2025](https://www.cit.tum.de/fileadmin/w00byx/cit/Studium/Studiengaenge/Bachelor_Elektrotechnik_Informationstechnik/Modulhandbuch_Studiengang_BSEI_2025-07-23.pdf), Schaltungstheorie [EI00130], S. 18–20.
 
 Der Bachelor-Pflichtkern M1–M8 orientiert sich an folgenden KIT-Modulgruppen. Die Detailzuordnung zu KIT und TUM steht im Curriculum.
@@ -383,24 +383,24 @@ Die Belege bestimmen die fachliche Orientierung des Bachelor-Pflichtkerns. Das Q
 
 Der ausgearbeitete Wahlbereich umfasst M9 (KIT `M-ETIT-107222`, Elektrische Antriebe und Leistungselektronik), M10 (KIT `M-ETIT-107224`, Elektrische Energienetze), M11 (KIT `M-ETIT-106519`, Energieerzeugung und Speicherung) M12 (KIT `M-ETIT-106669`, Modellierung und Simulation komplexer Systeme) M13 (KIT `M-ETIT-106373`, Automatisierung, Regelung und Robotik) M14 (KIT `M-ETIT-107171`, Mikroelektronische Schaltungen und Systeme) M15 (KIT `M-ETIT-105356`, Eingebettete Systeme; Seminarbezug) M16 (KIT `M-ETIT-106365`, Sensorsysteme und Messsignalverarbeitung) M17 (KIT `M-ETIT-106364`, Nachrichtensysteme) M18 (KIT `M-ETIT-106962`, Antennen) M19 (KIT `M-ETIT-107173`, Grundlagen der Photonik) und M20 (KIT `M-ETIT-106679`, Medizinische Messtechnik). Die konkrete Lektionseinteilung ist redaktionell.
 
-M21 orientiert sich an ETH Zürich, Control Systems (`227-0103-00L`, Foundation Core; Curriculum G1/G2).
+M21 orientiert sich an ETH Zürich, Control Systems (`227-0103-00L`, Foundation Core; interne Monowlith-Curriculumgruppen G1/G2).
 
-M22 orientiert sich an ETH Zürich, Electric Energy Engineering (Curriculum G3).
+M22 orientiert sich an ETH Zürich, Electric Energy Engineering (interne Monowlith-Curriculumgruppe G3).
 
-M23 orientiert sich an ETH Zürich, Electronics and Photonics (Curriculum G4).
+M23 orientiert sich an ETH Zürich, Electronics and Photonics (interne Monowlith-Curriculumgruppe G4).
 
-M24 orientiert sich an ETH Zürich, Computers and Networks (Curriculum G5).
+M24 orientiert sich an ETH Zürich, Computers and Networks (interne Monowlith-Curriculumgruppe G5).
 
-M25 orientiert sich an ETH Zürich, Communication (Curriculum G6). Alle fünf Bachelor–Master-Brücken sind nun ausgearbeitet.
+M25 orientiert sich an ETH Zürich, Communication (interne Monowlith-Curriculumgruppe G6). Alle fünf Bachelor–Master-Brücken sind nun ausgearbeitet.
 
-M26 orientiert sich an ETH Zürich, Systems and Control (Curriculum G2), ergänzt durch MIT Underactuated Robotics, Stanford EE363 sowie Rawlings, Mayne und Diehl.
+M26 orientiert sich an ETH Zürich, Systems and Control (interne Monowlith-Curriculumgruppe G2), ergänzt durch MIT Underactuated Robotics, Stanford EE363 sowie Rawlings, Mayne und Diehl.
 
-M27 orientiert sich an ETH Zürich, Electric Energy Engineering (Curriculum G3), ergänzt durch MATPOWER, MIT OpenCourseWare und Imperix TN145.
+M27 orientiert sich an ETH Zürich, Electric Energy Engineering (interne Monowlith-Curriculumgruppe G3), ergänzt durch MATPOWER, MIT OpenCourseWare und Imperix TN145.
 
-M28 orientiert sich an ETH Zürich, Electronics and Photonics (Curriculum G4), ergänzt durch Analog Devices und MIT OpenCourseWare.
+M28 orientiert sich an ETH Zürich, Electronics and Photonics (interne Monowlith-Curriculumgruppe G4), ergänzt durch Analog Devices und MIT OpenCourseWare.
 
-M29 orientiert sich an ETH Zürich, Computers and Networks (Curriculum G5), ergänzt durch MIT OpenCourseWare, Linux DMA-Dokumentation und Arm.
+M29 orientiert sich an ETH Zürich, Computers and Networks (interne Monowlith-Curriculumgruppe G5), ergänzt durch MIT OpenCourseWare, Linux DMA-Dokumentation und Arm.
 
-M30 orientiert sich an ETH Zürich, Communication (Curriculum G6), ergänzt durch MIT OpenCourseWare, Universität Stuttgart und ITU-T G Supplement 39.
+M30 orientiert sich an ETH Zürich, Communication (interne Monowlith-Curriculumgruppe G6), ergänzt durch MIT OpenCourseWare, Universität Stuttgart und ITU-T G Supplement 39.
 
-M31 orientiert sich an ETH Zürich, Projects and Master’s Thesis (Curriculum G8), sowie TUM (G9), ergänzt durch The Turing Way und NIST/SEMATECH.
+M31 orientiert sich an ETH Zürich, Projects and Master’s Thesis (interne Monowlith-Curriculumgruppe G8), sowie TUM (interne Monowlith-Curriculumgruppe G9), ergänzt durch The Turing Way und NIST/SEMATECH.
