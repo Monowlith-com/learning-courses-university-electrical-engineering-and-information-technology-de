@@ -2,9 +2,9 @@
 document_id: university_electrical_engineering_de:quellenverzeichnis
 series_id: university_electrical_engineering_de:M1-L1
 series_part: 175
-document_version: 0.25.23
+document_version: 0.25.24
 created: '2026-11-19'
-updated: '2026-11-27'
+updated: '2026-11-29'
 title: Quellenverzeichnis
 author: Stephan Kühn
 document_type: Begleitmaterial
@@ -80,6 +80,11 @@ Für M29: ETH Zürich, Computers and Networks (interne Monowlith-Curriculumgrupp
 Für M30: ETH Zürich, Communication (interne Monowlith-Curriculumgruppe G6), ergänzt durch MIT OpenCourseWare, Universität Stuttgart und ITU-T G Supplement 39.
 
 Für M31: ETH Zürich, Projects and Master’s Thesis (interne Monowlith-Curriculumgruppe G8), sowie TUM (interne Monowlith-Curriculumgruppe G9), ergänzt durch The Turing Way und NIST/SEMATECH.
+
+## Fachquellen zur Einführung {#S3}
+
+- [Computer History Museum – The Silicon Engine: Timeline](https://www.computerhistory.org/siliconengine/timeline/) · Eintrag 1947: Demonstration des Punktkontakttransistors · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
+- [IEA – Electricity Grids and Secure Energy Transitions: Executive summary (2023)](https://www.iea.org/reports/electricity-grids-and-secure-energy-transitions/executive-summary) · Executive summary: flexible, modernisierte und digitale Netze bei variabler Einspeisung · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
 
 ## Lehrquellen nach Lektion {#S2}
 
@@ -222,7 +227,7 @@ Für M31: ETH Zürich, Projects and Master’s Thesis (interne Monowlith-Curricu
 
 ### [M4-L5 – Maxwell-Gleichungen und Wellenausbreitung](30-M04-L05.md)
 
-- [OpenStax – University Physics Volume 2, § 16.1 Maxwell’s Equations and Electromagnetic Waves](https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves) · Zusammenhang der vier Feldgleichungen. · Zuletzt abgerufen: 2026-11-22
+- [OpenStax – University Physics Volume 2, § 16.1 Maxwell’s Equations and Electromagnetic Waves](https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves) · Zusammenhang der vier Feldgleichungen. · Zusätzlich für [Einführung](10-Introduction.md) · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29
 - [OpenStax – University Physics Volume 2, § 16.2 Plane Electromagnetic Waves](https://openstax.org/books/university-physics-volume-2/pages/16-2-plane-electromagnetic-waves) · Wellengleichung, Feldrichtungen und Wellenlänge. · Zuletzt abgerufen: 2026-11-22
 - [OpenStax – University Physics Volume 2, § 16.3 Energy Carried by Electromagnetic Waves](https://openstax.org/books/university-physics-volume-2/pages/16-3-energy-carried-by-electromagnetic-waves) · Poynting-Vektor und mittlere Leistungsflussdichte. · Zuletzt abgerufen: 2026-11-22
 
