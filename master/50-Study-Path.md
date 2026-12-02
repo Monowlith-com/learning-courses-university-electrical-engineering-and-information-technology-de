@@ -368,7 +368,7 @@ Alle 31 Module und 171 deutschsprachigen Lektionen sind ausgearbeitet. Der eigen
 ## Belegbasis {#S4}
 
 - [KIT – B.Sc. Elektrotechnik und Informationstechnik, Modulhandbuch SoSe 2026 (Stand 06.03.2026)](https://s.kit.edu/mhb-etit-bsc23) · SPO 2023, Abschnitte 11.4 und 12.41, Lineare Elektrische Netze (M-ETIT-106417); Curriculumbeleg · Zuletzt abgerufen: 2026-11-25
-- [TUM – B.Sc. Elektrotechnik und Informationstechnik, Modulhandbuch 23.07.2025](https://www.cit.tum.de/fileadmin/w00byx/cit/Studium/Studiengaenge/Bachelor_Elektrotechnik_Informationstechnik/Modulhandbuch_Studiengang_BSEI_2025-07-23.pdf), Schaltungstheorie [EI00130], S. 18–20.
+- [TUM – B.Sc. Elektrotechnik und Informationstechnik, Modulhandbuch 23.07.2025](https://www.cit.tum.de/fileadmin/w00byx/cit/Studium/Studiengaenge/Bachelor_Elektrotechnik_Informationstechnik/Modulhandbuch_Studiengang_BSEI_2025-07-23.pdf), Schaltungstheorie [EI00130], S. 18–20 · Zuletzt abgerufen: 2026-11-25
 
 Der Bachelor-Pflichtkern M1–M8 orientiert sich an folgenden KIT-Modulgruppen. Die Detailzuordnung zu KIT und TUM steht im Curriculum.
 
